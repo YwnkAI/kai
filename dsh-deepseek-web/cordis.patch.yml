@@ -1,0 +1,8 @@
+# DeepSeek网页版: a left-sidebar browser entry.
+#
+# One row only. The Node half is a no-op; the browser half registers the
+# sidebar entry and the main panel that hosts an Electron <webview> guest
+# approved by the Desktop main process.
+- insert:
+    - id: deepseek-web
+      name: dsh-deepseek-web
