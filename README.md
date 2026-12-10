@@ -1,13 +1,21 @@
 # kai
 
-Open-source plugins, skills, and small tools by [YwnkAI](https://github.com/YwnkAI).
+[YwnkAI](https://github.com/YwnkAI) 的开源插件、Skill 与小工具合集仓库。
 
-## Projects
+## 项目列表
 
-| Directory | Description |
+| 目录 | 说明 |
 | --- | --- |
-| [`dsh-deepseek-web`](./dsh-deepseek-web) | DeepSeek Harness left-sidebar entry that opens a dedicated browser view on `https://chat.deepseek.com/`. |
+| [`dsh-deepseek-web`](./dsh-deepseek-web) | DeepSeek Harness 左侧栏插件，无需切换或新建会话即可在独立内置浏览器视图中打开 `https://chat.deepseek.com/`。 |
 
-## License
+## 使用方式
+
+按需克隆本仓库或下载对应子目录，具体安装与配置请查看各目录内的 `README.md`。
+
+```bash
+git clone https://github.com/YwnkAI/kai.git
+```
+
+## 开源协议
 
 [MIT](./LICENSE)
